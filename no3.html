@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ask Her Out</title>
+
+    <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+    <div class="container">
+
+        <!-- Local GIF (loads instantly + fades in smoothly) -->
+        <img src="maan ja na kitne nakhre karegi.gif" alt="cute gif" class="gif" loading="lazy" />
+
+        <h1>Maanja na! Kitne nakhre karegi 🥹</h1>
+
+        <div class="btn">
+            <a href="yes.html">Yes</a>
+            <a id="move-random" href="#">No</a>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+
+    <script>
+        // Smooth fade-in effect for GIF
+        document.addEventListener("DOMContentLoaded", () => {
+            const gif = document.querySelector(".gif");
+            gif.addEventListener("load", () => {
+                gif.classList.add("loaded");
+            });
+        });
+    </script>
+</body>
+</html>
